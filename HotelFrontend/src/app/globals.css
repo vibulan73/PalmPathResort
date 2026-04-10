@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --font-playfair: 'Playfair Display', serif;
+  --font-lato: 'Lato', sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@utility btn-primary {
+  display: inline-block;
+  background-color: #C9A84C !important;
+  color: #1a1a2e !important;
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  border: 2px solid #C9A84C;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+  text-decoration: none;
+  opacity: 1 !important;
+
+  &:hover {
+    background-color: #b8943e !important;
+    border-color: #b8943e !important;
+  }
+
+  &:disabled {
+    opacity: 0.5 !important;
+    cursor: not-allowed;
+  }
+}
+
+@utility btn-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: #C9A84C;
+  font-weight: 600;
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.75rem 1.75rem;
+  border-radius: 9999px;
+  border: 2px solid #C9A84C;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+  text-decoration: none;
+
+  &:hover {
+    background-color: #C9A84C;
+    color: #1a1a2e;
+  }
+}
+
+@utility luxury-shadow {
+  box-shadow: 0 4px 24px 0 rgba(26, 26, 46, 0.08), 0 1.5px 6px 0 rgba(201, 168, 76, 0.07);
+}
+
+@utility card-hover {
+  transition: transform 0.2s, box-shadow 0.2s;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 32px 0 rgba(26, 26, 46, 0.13), 0 3px 10px 0 rgba(201, 168, 76, 0.1);
+  }
+}
+
+@utility section-padding {
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}

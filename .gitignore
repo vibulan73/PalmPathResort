@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Next.js
+.next/
+out/
+
+# Environment files (contain secrets)
+.env.local
+.env.*.local
+*.env
+
+# Spring Boot build
+HotelBackend/target/
+HotelBackend/*.jar
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
